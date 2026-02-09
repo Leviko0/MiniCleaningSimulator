@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CleaningSimulator.App/1.0.0": {
+        "dependencies": {
+          "CleaningSimulator.Core": "1.0.0"
+        },
+        "runtime": {
+          "CleaningSimulator.App.dll": {}
+        }
+      },
+      "CleaningSimulator.Core/1.0.0": {
+        "runtime": {
+          "CleaningSimulator.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CleaningSimulator.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CleaningSimulator.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

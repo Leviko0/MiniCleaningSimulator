@@ -1,0 +1,11 @@
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\bin\Debug\net9.0\CleaningSimulator.Core.deps.json
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\bin\Debug\net9.0\CleaningSimulator.Core.dll
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\bin\Debug\net9.0\CleaningSimulator.Core.pdb
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.AssemblyInfoInputs.cache
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.AssemblyInfo.cs
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.csproj.CoreCompileInputs.cache
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.dll
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\refint\CleaningSimulator.Core.dll
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\CleaningSimulator.Core.pdb
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\CleaningSimulator.Core\obj\Debug\net9.0\ref\CleaningSimulator.Core.dll

@@ -1,0 +1,4 @@
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\MiniCleaningSimulator\obj\Debug\net9.0\MiniCleaningSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\MiniCleaningSimulator\obj\Debug\net9.0\MiniCleaningSimulator.AssemblyInfoInputs.cache
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\MiniCleaningSimulator\obj\Debug\net9.0\MiniCleaningSimulator.AssemblyInfo.cs
+C:\Users\levinkohrt\source\repos\MiniCleaningSimulator\MiniCleaningSimulator\obj\Debug\net9.0\MiniCleaningSimulator.csproj.CoreCompileInputs.cache
